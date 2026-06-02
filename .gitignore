@@ -1,0 +1,25 @@
+# SAM Model Checkpoint (too large for GitHub, will be downloaded automatically)
+sam_vit_b_01ec64.pth
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Made with Bob
