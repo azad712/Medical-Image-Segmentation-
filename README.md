@@ -3,6 +3,7 @@
 ## Overview
 This project demonstrates the use of Meta's Segment Anything Model (SAM) for medical image segmentation. SAM is a powerful foundation model for image segmentation that can segment any object in any image.
 
+Model Link : https://drive.google.com/file/d/11Ja9hEDI_r8oLxIhWbigXJN9GIRu5jwT/view?usp=sharing
 ## Features
 - **Automatic Segmentation**: Generates multiple segmentation masks automatically
 - **Point-based Segmentation**: Uses point prompts to guide segmentation
